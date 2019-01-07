@@ -1,20 +1,21 @@
 # ARQUITECTURA DE APLICACIONES
 ## TEMA "Contruir socrative"
 
-Integrantes
-Jonathan Yaguana
-Pablo Jirón
+Integrantes:
+### Jonathan Yaguana
+### Pablo Jirón
 
 ### Herramientas a Utilizar
 - Vuejs  https://vuejs.org 
 - Backend (sparkJava - https://sparkjava.com) 
+- ORM
 
 ## Requerimientos
 ### Profesor
-* Crear 3 tipos de cuestionarios (Opcion multiple - Verdadero/Falso - Respuesta Corta)
+* Crear cuestionarios con 3 tipos de preguntas (Opción múltiple - Verdadero/Falso - Respuesta Corta)
 * Lanzar Cuestionario
-* Obtener Resultados de los cuestionarios
+* Descargas estadisticas (archivos.csv)
 
 ### Estudiante
-* Contestar los cuestionarios
+* Contestar a los cuestionarios
 
